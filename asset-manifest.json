@@ -1,15 +1,15 @@
 {
   "files": {
     "main.css": "/agnik/static/css/main.f4bd46dc.chunk.css",
-    "main.js": "/agnik/static/js/main.845cb323.chunk.js",
-    "main.js.map": "/agnik/static/js/main.845cb323.chunk.js.map",
+    "main.js": "/agnik/static/js/main.3aa12304.chunk.js",
+    "main.js.map": "/agnik/static/js/main.3aa12304.chunk.js.map",
     "runtime-main.js": "/agnik/static/js/runtime-main.7e3fbc04.js",
     "runtime-main.js.map": "/agnik/static/js/runtime-main.7e3fbc04.js.map",
     "static/css/2.032362bf.chunk.css": "/agnik/static/css/2.032362bf.chunk.css",
     "static/js/2.566cf689.chunk.js": "/agnik/static/js/2.566cf689.chunk.js",
     "static/js/2.566cf689.chunk.js.map": "/agnik/static/js/2.566cf689.chunk.js.map",
     "index.html": "/agnik/index.html",
-    "precache-manifest.235d141234229a52021813c513de5551.js": "/agnik/precache-manifest.235d141234229a52021813c513de5551.js",
+    "precache-manifest.6c9f720d60e41960729db88772fa8760.js": "/agnik/precache-manifest.6c9f720d60e41960729db88772fa8760.js",
     "service-worker.js": "/agnik/service-worker.js",
     "static/css/2.032362bf.chunk.css.map": "/agnik/static/css/2.032362bf.chunk.css.map",
     "static/css/main.f4bd46dc.chunk.css.map": "/agnik/static/css/main.f4bd46dc.chunk.css.map",
@@ -25,6 +25,6 @@
     "static/css/2.032362bf.chunk.css",
     "static/js/2.566cf689.chunk.js",
     "static/css/main.f4bd46dc.chunk.css",
-    "static/js/main.845cb323.chunk.js"
+    "static/js/main.3aa12304.chunk.js"
   ]
 }

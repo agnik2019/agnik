@@ -1,6 +1,6 @@
 self.__precacheManifest = (self.__precacheManifest || []).concat([
   {
-    "revision": "d29dbdc5b71c5b03fbce4cc90ee39040",
+    "revision": "01ccb6a886b15608cabb1971fa8f0040",
     "url": "/agnik/index.html"
   },
   {
@@ -8,7 +8,7 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/agnik/static/css/2.032362bf.chunk.css"
   },
   {
-    "revision": "7c55ea1d2c86a28e5cda",
+    "revision": "1ac6766beb8bb89e4fc0",
     "url": "/agnik/static/css/main.f4bd46dc.chunk.css"
   },
   {
@@ -20,8 +20,8 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/agnik/static/js/2.566cf689.chunk.js.LICENSE.txt"
   },
   {
-    "revision": "7c55ea1d2c86a28e5cda",
-    "url": "/agnik/static/js/main.845cb323.chunk.js"
+    "revision": "1ac6766beb8bb89e4fc0",
+    "url": "/agnik/static/js/main.3aa12304.chunk.js"
   },
   {
     "revision": "ca8ac5b90f9a4231e993",
