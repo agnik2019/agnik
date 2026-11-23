@@ -142,15 +142,21 @@ export const publications = [
     ],
   },
   {
-    id: "jamia-multiturn",
+    id: "jmir-multiturn",
     section: "review",
     featured: false,
     title:
-      "Theory-Guided Multi-Turn Cancer Screening Communication With Large Language Models: Framework Development and Evaluation Study",
-    authors: "Agnik Saha (first author) et al.",
+      "Theory-Grounded Evaluation of Multi-Turn Large Language Model Communication for Cancer Screening: Framework Development and Evaluation Study",
+    authors:
+      "Agnik Saha, Victoria Churchill, Alexander Eaves, Ugur Kursuncu, and Muhammed Y. Idris",
     venue: "Under review",
     year: 2026,
-    links: [],
+    links: [
+      {
+        label: "Preprint",
+        href: "https://preprints.jmir.org/preprint/117464",
+      },
+    ],
   },
   {
     id: "ieee-kg",
