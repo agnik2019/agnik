@@ -8,8 +8,10 @@ import {
   profile,
   skills,
 } from "../content";
+import { professionalService } from "../researchAreas";
 import Page from "../components/Page";
 import { lineAnim, rise } from "../animation";
+import "./cv.scss";
 import gsuLogo from "../img/logos/gsu.png";
 import iitkgpLogo from "../img/logos/iitkgp.png";
 import iemLogo from "../img/logos/iem.png";
@@ -63,6 +65,23 @@ export default function CV() {
             </li>
           ))}
       </ul>
+      <p className="resume-row">
+        <a
+          className="resume-link"
+          href={`${process.env.PUBLIC_URL}/assets/documents/Agnik_Saha_Resume_2027.pdf`}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path
+              fill="currentColor"
+              d="M6 2h8l6 6v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zm7 1.5V9h5.5L13 3.5zM8 13h8v1.5H8V13zm0 3.5h8V18H8v-1.5z"
+            />
+          </svg>
+          View Résumé (PDF)
+          <span className="visually-hidden"> (opens in a new tab)</span>
+        </a>
+      </p>
 
       <section className="section" aria-labelledby="education">
         <h2 id="education">Education</h2>
@@ -108,6 +127,15 @@ export default function CV() {
             >
               <p>{item.detail}</p>
             </CvEntry>
+          ))}
+        </ul>
+      </section>
+
+      <section className="section" aria-labelledby="service">
+        <h2 id="service">Professional service</h2>
+        <ul className="service-list">
+          {professionalService.map((item) => (
+            <li key={item}>{item}</li>
           ))}
         </ul>
       </section>

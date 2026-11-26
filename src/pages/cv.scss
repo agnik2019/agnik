@@ -1,0 +1,49 @@
+.resume-row {
+  margin: 0.85rem 0 0;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.resume-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.45rem 0.75rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.resume-link svg {
+  width: 1.15rem;
+  height: 1.15rem;
+  flex-shrink: 0;
+}
+
+.service-list {
+  margin: 0;
+  padding-left: 1.15rem;
+}
+
+.service-list li {
+  margin-bottom: 0.55rem;
+}
+
+@media (max-width: 640px) {
+  .resume-link {
+    max-width: 100%;
+  }
+}
