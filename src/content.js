@@ -35,6 +35,20 @@ export const bio = [
 
 export const publications = [
   {
+    id: "ieee-kg",
+    section: "published",
+    featured: true,
+    title:
+      "Bridging Theory and Practice through LLM-Driven Knowledge Graph Construction",
+    authors: "Agnik Saha et al.",
+    venue:
+      "Accepted as a regular paper, 21st IEEE International Conference on Semantic Computing (ICSC)",
+    year: 2027,
+    links: [
+      { label: "Conference", href: "https://www.semanticcomputing.org/" },
+    ],
+  },
+  {
     id: "jmir-cancer",
     section: "published",
     featured: true,
@@ -158,17 +172,6 @@ export const publications = [
       },
     ],
   },
-  {
-    id: "ieee-kg",
-    section: "review",
-    featured: false,
-    title:
-      "Bridging Theory and Practice through LLM-Driven Knowledge Graph Construction",
-    authors: "Agnik Saha et al.",
-    venue: "Under review",
-    year: 2026,
-    links: [],
-  },
 ];
 
 export const researchProjects = [
@@ -268,6 +271,14 @@ export const researchProjects = [
 ];
 
 export const news = [
+  {
+    id: "icsc-2027",
+    date: "December 7, 2026",
+    text:
+      "Paper accepted at ICSC 2027: “Bridging Theory and Practice through LLM-Driven Knowledge Graph Construction” was accepted as a regular paper at the 21st IEEE International Conference on Semantic Computing, February 1–3, 2027, in Laguna Hills, California.",
+    href: "https://www.semanticcomputing.org/",
+    linkLabel: "Conference",
+  },
   {
     id: "icwsm",
     date: "May 2026",

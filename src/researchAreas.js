@@ -7,7 +7,7 @@ const areas = [
     id: "knowledge",
     title: "Knowledge representation and reasoning",
     intro:
-      "I study how structured sources can improve what an online knowledge community says. My M.Tech thesis proposes using book content to enrich Wikipedia, and it also analyzes how question-answering communities respond. The community-response results are grouped with the network science projects below. A separate manuscript on LLM-driven knowledge graph construction is under review and listed on the publications page.",
+      "I study how structured sources can improve what an online knowledge community says. My M.Tech thesis proposes using book content to enrich Wikipedia, and it also analyzes how question-answering communities respond. The community-response results are grouped with the network science projects below. A paper on LLM-driven knowledge graph construction has been accepted as a regular paper at ICSC 2027 and is listed on the publications page.",
     projectIds: ["mtech-thesis"],
   },
   {
